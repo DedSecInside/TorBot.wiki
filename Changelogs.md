@@ -1,0 +1,53 @@
+# Changelog
+***
+
+
+## 1.2.0 | (Currently in Development)
+
+### Added
+
+Save to JSON
+Testcase for Save to JSON
+## 1.1.0 - July 6, 2017 - Present
+
+### Added
+
+Updater
+Version checker
+## 1.0.0 - Jun 28, 2017 - July 5
+
+### Added
+
+Argument parser support
+Made live url checker optional
+Multiple domain extension support
+Quiet mode
+Changed
+
+Default Live url checker
+## 0.0.3 - Jun 18, 2017 - Jun 27
+
+### Added
+
+Resources and Samples
+Color to modules
+Live website checking
+CODE_OF_CONDUCT
+Travis CI integration
+## 0.0.2 - Jun 13, 2017 - Jun 17
+
+### Added
+
+Tor.md
+LICENSE
+Page reader
+Weblink fetcher
+Email fetcher
+Test case for get weblink
+Testcase for get email
+## 0.0.1 - May 17, 2017 - Jun 3
+
+### Added
+
+README file
+Test directory
